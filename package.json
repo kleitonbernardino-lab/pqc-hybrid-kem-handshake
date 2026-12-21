@@ -1,0 +1,25 @@
+{
+  "name": "pqc-hybrid-kem-handshake",
+  "version": "0.1.0",
+  "description": "Educational reference implementation of a fail-closed X25519 + ML-KEM-768 (FIPS 203) hybrid post-quantum key encapsulation handshake with transcript-bound HKDF-SHA256 combiner.",
+  "type": "module",
+  "main": "./dist/hybrid_kem.js",
+  "types": "./dist/hybrid_kem.d.ts",
+  "license": "MIT",
+  "author": "Kleiton Bernardino <kleiton.bernardino@gmail.com>",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test ./dist/test/hybrid_kem.test.js",
+    "bench": "npm run build && node ./dist/examples/benchmark.js"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "^0.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
