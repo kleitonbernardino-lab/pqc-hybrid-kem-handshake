@@ -14,7 +14,7 @@ import {
   hybridEncapsulate,
 } from "../src/hybrid_kem.js";
 
-test("deterministic FIPS 203 ML-KEM-768 + X25519 KAT seed reproducibility", () => {
+test("deterministic FIPS 203 ML-KEM-768 + X25519 seed reproducibility", () => {
   const mlkemSeed64 = new Uint8Array(64);
   const x25519Seed32 = new Uint8Array(32);
   for (let i = 0; i < 64; i++) mlkemSeed64[i] = (i * 7 + 3) & 0xff;

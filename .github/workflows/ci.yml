@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   verify-node22:
-    name: Node.js 22 (TypeScript Build, KAT & Tamper Fail-Closed Tests, Benchmark)
+    name: Node.js 22 (TypeScript Build, Determinism & Tamper Fail-Closed Tests, Benchmark)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

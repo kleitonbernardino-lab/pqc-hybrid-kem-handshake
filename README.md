@@ -63,7 +63,7 @@ const recoveredSecret = hybridDecapsulate(recipient, bundle, context);
 ---
 
 ## 4. Verification Suite (`6/6` Node.js Test Runner Suites)
-- Deterministic 64-byte FIPS 203 `ML-KEM-768` + 32-byte `X25519` seed KAT reproducibility.
+- Deterministic 64-byte `ML-KEM-768` + 32-byte `X25519` seed reproducibility check (note: tests internal determinism rather than an external NIST ACVP vector file).
 - End-to-end encapsulate/decapsulate session key equality with channel-binding context.
 - Fail-closed rejection on 1-bit tampered `ML-KEM-768` ciphertext.
 - Fail-closed rejection on substituted `X25519` ephemeral public key.
