@@ -16,7 +16,7 @@
     "bench": "npm run build && node ./dist/examples/benchmark.js"
   },
   "dependencies": {
-    "@noble/post-quantum": "^0.2.1"
+    "@noble/post-quantum": "^0.8.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
